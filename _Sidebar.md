@@ -11,5 +11,6 @@
 ## Weaponry
 The ArcCW Weaponry have their own github repository.
 > [**ArcCW** - Halo CE+ Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2161253270)
+>> [ArcCW Halo CE+ Weaponry Github](https://github.com/SnowySnowtime/haloceweapons)
 * [**ArcCW** - Halo CE+ MCC Skins](https://steamcommunity.com/sharedfiles/filedetails/?id=2306657447)
 * [**DRC** - Halo SWEPS Extension](https://steamcommunity.com/sharedfiles/filedetails/?id=2415793339)
