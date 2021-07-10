@@ -1,5 +1,6 @@
 ## Workshop Links
 > [**Requirement** - Draconic Base (Vuthakral)](https://steamcommunity.com/sharedfiles/filedetails/?id=1847505933)
+Draconic Base Github - (https://github.com/Vuthakral/Draconic_Base)
 * [Halo CE+ Project Shared Content](https://steamcommunity.com/sharedfiles/filedetails/?id=2282247789)
 * [Halo CE Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=2176388456)
 * [Halo CE/SPV3 Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=2391999051)
