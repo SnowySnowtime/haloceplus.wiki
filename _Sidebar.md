@@ -9,7 +9,6 @@
 * [Halo 3 Vehicles](https://steamcommunity.com/sharedfiles/filedetails/?id=2289861531)
 * [Halo Covenant Edition](https://steamcommunity.com/sharedfiles/filedetails/?id=2357993282)
 ## Weaponry
-The ArcCW Weaponry have their own github repository.
 > [**ArcCW** - Halo CE+ Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2161253270)
 >> [ArcCW Halo CE+ Weaponry Github](https://github.com/SnowySnowtime/haloceweapons)
 * [**ArcCW** - Halo CE+ MCC Skins](https://steamcommunity.com/sharedfiles/filedetails/?id=2306657447)
