@@ -1,4 +1,4 @@
-## Workshop Links for the Halo CE+ Project
+## Workshop Links
 ***
 > [**Requirement** - Draconic Base](https://steamcommunity.com/sharedfiles/filedetails/?id=1847505933)
 * [Halo CE+ Project Shared Content](https://steamcommunity.com/sharedfiles/filedetails/?id=2282247789)
